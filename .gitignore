@@ -1,0 +1,8 @@
+# .gitignore
+venv/
+__pycache__/
+*.pyc
+.env
+.py-base-env/
+py-base-env/
+.pytest_cache/
